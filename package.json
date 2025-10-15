@@ -1,0 +1,37 @@
+{
+  "name": "appium-test-app",
+  "version": "1.0.0",
+  "description": "Appium mobile test automation framework for iOS and Android applications",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha tests/**/*.test.js --timeout 60000",
+    "test:android": "TEST_PLATFORM=android npm test",
+    "test:ios": "TEST_PLATFORM=ios npm test",
+    "test:smoke": "mocha tests/smoke/*.test.js --timeout 60000",
+    "appium-doctor": "appium-doctor",
+    "setup": "npm install && npm run appium-doctor"
+  },
+  "keywords": [
+    "appium",
+    "mobile",
+    "automation",
+    "testing",
+    "android",
+    "ios"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "appium": "^2.2.1",
+    "appium-doctor": "^1.16.2",
+    "appium-uiautomator2-driver": "^2.34.1",
+    "appium-xcuitest-driver": "^5.12.2",
+    "mocha": "^10.2.0",
+    "chai": "^4.3.8",
+    "webdriverio": "^8.19.0",
+    "@wdio/logger": "^8.16.17"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
